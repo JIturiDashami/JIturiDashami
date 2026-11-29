@@ -1,7 +1,6 @@
 <h1 align="center">Hi there 👋, I'm Dashami Jituri</h1>
 
 <h3 align="center">An Open Source Contributor and Aspiring GSoC'27 Developer</h3>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=Dashami%20Jituri&fontSize=48&fontAlignY=38&desc=B.Tech%20IT%20%7C%20AOSSIE%20Contributor&descAlignY=60" alt="Banner" width="100%">
 </p>
